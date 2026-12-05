@@ -1,5 +1,5 @@
 name: Issue Guard
-#测试
+
 on:
   issues:
     types: [opened]
