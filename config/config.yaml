@@ -130,15 +130,22 @@ rss:
     - id: "hacker-news"
       name: "Hacker News"
       url: "https://hnrss.org/frontpage"
+      enabled: false
 
     - id: "ruanyifeng"
       name: "阮一峰的网络日志"
       url: "http://www.ruanyifeng.com/blog/atom.xml"
       max_age_days: 7
-     
+
     - id: "yahoo-finance"
       name: "雅虎财经"
       url: "https://finance.yahoo.com/news/rssindex"
+      enabled: false
+
+    - id: "V2EX"
+      name: "V2EX"
+      url: "https://www.v2ex.com/index.xml"
+      max_age_days: 1
 
     # 自定义源示例
     # - id: "custom-feed"
